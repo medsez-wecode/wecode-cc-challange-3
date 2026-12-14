@@ -44,10 +44,14 @@ A check script tells you which tickets are solved.
 - This is a **solo** challenge. You work alone, on your own computer.
 - You may use any git command.
 - For ticket 2, also write what Leo must do **outside** git about the password.
+- **Fair play:** read other people's answer issues only after you have posted yours.
 
 ## What you hand in
 
-Your repository and a short note. For each ticket: the commands you used, and one sentence about what each command does.
+[Open your answer issue](https://github.com/medsez-wecode/wecode-cc-challange-3/issues/new?template=answer.yml) with:
+
+- the output of the check script
+- for each ticket: the commands you used, and one sentence about what each command does
 
 At the review, you solve one ticket live and explain each step.
 
