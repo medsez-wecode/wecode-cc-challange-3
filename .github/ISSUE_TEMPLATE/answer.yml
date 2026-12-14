@@ -1,0 +1,48 @@
+name: My answer
+description: Hand in your Git Rescue answer. One issue per person.
+title: "Answer: your name"
+labels: ["answer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Work alone. Read other people's answers only after you have posted yours.
+  - type: textarea
+    id: check-output
+    attributes:
+      label: Check script output
+      description: Run the check script at the end and paste what it prints.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: commands
+    attributes:
+      label: Your commands
+      description: For each ticket you solved, the commands you used and one sentence about what each command does.
+      value: |
+        ### Ticket 1 · My work is gone
+
+        ### Ticket 2 · A password in the history
+
+        ### Ticket 3 · Two branches, one file
+
+        ### Ticket 4 · The wrong branch
+
+        ### Ticket 5 · It worked last week
+    validations:
+      required: true
+  - type: textarea
+    id: outside-git
+    attributes:
+      label: Ticket 2 · Outside git
+      description: What must Leo do outside git about the password?
+  - type: checkboxes
+    id: before-you-send
+    attributes:
+      label: Before you send
+      options:
+        - label: I can explain every command I used.
+          required: true
+        - label: I can solve one ticket live at the review.
+          required: true
